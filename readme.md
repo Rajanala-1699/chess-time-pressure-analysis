@@ -12,9 +12,12 @@ Explore the relationship between time management and potential mistakes.
 Use data-driven analysis to understand performance under pressure.
 
 Technologies Used
-Python – Data processing and analysis
-Pandas – Data manipulation and analysis
-Streamlit – Interactive web application and dashboard
+Python – Core programming language
+Streamlit – Interactive dashboard and web application deployment
+Pandas & NumPy – Data manipulation and numerical analysis
+python-chess – Chess game parsing, move handling, and position analysis
+DuckDB – Analytical SQL queries and data processing
+Requests – HTTP requests and data retrieval
 
 Analysis
 The project focuses on examining chess games through the lens of time management, including:
